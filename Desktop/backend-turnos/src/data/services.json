@@ -1,0 +1,66 @@
+
+[
+  {
+    "id": 1,
+    "name": "Cabina solar - 8 minutos",
+    "description": "Sesión individual de cabina solar de 8 minutos",
+    "duration": 8,
+    "price": 0,
+    "category": "cabina-solar",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Cabina solar - 12 minutos",
+    "description": "Sesión individual de cabina solar de 12 minutos",
+    "duration": 12,
+    "price": 0,
+    "category": "cabina-solar",
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Cabina solar - 15 minutos",
+    "description": "Sesión individual de cabina solar de 15 minutos",
+    "duration": 15,
+    "price": 0,
+    "category": "cabina-solar",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Primera consulta nutricional",
+    "description": "Primera consulta de nutrición",
+    "duration": 60,
+    "price": 0,
+    "category": "nutricion",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Control nutricional",
+    "description": "Consulta de control nutricional",
+    "duration": 30,
+    "price": 0,
+    "category": "nutricion",
+    "available": true
+  },
+  {
+    "id": 6,
+    "name": "Consulta nutricional larga",
+    "description": "Consulta nutricional extendida",
+    "duration": 60,
+    "price": 0,
+    "category": "nutricion",
+    "available": true
+  },
+  {
+    "id": 7,
+    "name": "Entrenamiento individual",
+    "description": "Sesión individual de entrenamiento",
+    "duration": 60,
+    "price": 0,
+    "category": "entrenamiento",
+    "available": true
+  }
+]
